@@ -12,7 +12,7 @@
 - Nyx - Laia
 - Celestine - Judith
 - Fray Tilo - David
-- Loadi (Loadinar) - (jugador por confirmar)
+- Loadi (Loadinar) - Juanan
 
 ## Lugares y NPCs
 - [[2.- DnD/Historias/Crónicas de Draeteria/Lugares/El Mundo de Draeteria\|El Mundo de Draeteria]]
@@ -21,3 +21,5 @@
 - [[2.- DnD/Historias/Crónicas de Draeteria/Lugares/Malfesto\|Malfesto]]
 ## Sesiones
 - [[2.- DnD/Historias/Crónicas de Draeteria/Sesiones/EP01 - 20261023\|EP01 - 20261023]]
+- [[2.- DnD/Historias/Crónicas de Draeteria/Sesiones/EP02 - 20261030\|EP02 - 20261030]]
+- [[2.- DnD/Historias/Crónicas de Draeteria/Sesiones/EP03 - 20261106\|EP03 - 20261106]]

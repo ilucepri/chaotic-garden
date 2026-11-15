@@ -22,9 +22,15 @@ La capital. Está en medio del lago del Ojo del Dragón y se une al resto del co
 
 ![leócidas.png](/img/user/2.-%20DnD/Historias/Cr%C3%B3nicas%20de%20Draeteria/Docs/le%C3%B3cidas.png)
 
-### Verdrin y el Bosque de los Colosos
+### Bhergrim y el Bosque de los Colosos
 
-Ciudad en la linde del Bosque de los Colosos, cerca del fuerte de la orden de Loadi. Allí ataca **la bestia**, y las criaturas del bosque están saliendo de su territorio (EP01).
+Pueblo en la linde del Bosque de los Colosos, a día y medio de Leóciras y cerca del fuerte de los Lobos Esmeralda (buena parte de sus suministros pasa por aquí). En el centro hay un barracón enorme con las banderas de todas las órdenes, que hace también de consistorio; al lado, una pequeña iglesia y una taberna, el edificio más antiguo del pueblo. Alrededor, molinos y tierras de cultivo. Sirve como centro de entrenamiento para cadetes, a los que llevan al interior del bosque a ganar experiencia.
+
+Las tierras más cercanas al bosque están dañadas por ataques de animales, y la gente, sin ser militar, sabe defenderse. Hay pocos vecinos para tantas casas. Allí ataca **la bestia**, que según la loba Hati es "extranjera": algo grande que no es del bosque y que ha echado a las criaturas de sus territorios (EP01, EP02).
+
+El **Bosque de los Colosos** tiene árboles como varias secuoyas juntas, que menguan hacia la linde. Nadie sabe por qué sus criaturas son tan grandes; cuanto más adentro, más grandes. Hay teorías (el agua, un nexo arcano), nada confirmado.
+
+![EP02 - 20261030-1.png](/img/user/2.-%20DnD/Historias/Cr%C3%B3nicas%20de%20Draeteria/Docs/EP02%20-%2020261030-1.png)
 
 ### Los Viñedos Risueños
 
@@ -77,6 +83,12 @@ Bardo errante (genasi de fuego, cuentacuentos) y bailarina errante cuyas llamas 
 ![pyro_jidraldo.png](/img/user/2.-%20DnD/Historias/Cr%C3%B3nicas%20de%20Draeteria/Docs/pyro_jidraldo.png)
 
 ![randi_jidraldo.png](/img/user/2.-%20DnD/Historias/Cr%C3%B3nicas%20de%20Draeteria/Docs/randi_jidraldo.png)
+
+### Raymund McGreggor
+
+Responsable de Bhergrim, de unos cuarenta años, andar pausado y kilt. Recibió al grupo en EP02, agotado por los ataques continuos de bestias. Les contará los detalles de la situación.
+
+![EP02 - 20261030-3.png](/img/user/2.-%20DnD/Historias/Cr%C3%B3nicas%20de%20Draeteria/Docs/EP02%20-%2020261030-3.png)
 
 ## Información clave
 

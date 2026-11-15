@@ -83,4 +83,4 @@ El grupo regresa a casa de Eliander de madrugada (sobre las tres y media). Genya
 - Mañana hay **Consejo** (convocado por Eda). Sesión tranquila, sin cliffhanger; Arkos pasó la noche con Eda.
 
 ---
-[[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP024 - 20261012 - La cena de Eda\|<- Anterior]] | [[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP026 - 20261026\|Siguiente ->]]
+[[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP024 - 20261012 - La cena de Eda\|<- Anterior]] | [[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP026 - 20261026 - El destierro fingido\|Siguiente ->]]
