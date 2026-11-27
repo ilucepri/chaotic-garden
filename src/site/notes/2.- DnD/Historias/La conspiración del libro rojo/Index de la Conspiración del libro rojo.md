@@ -22,3 +22,4 @@
 - [[2.- DnD/Historias/La conspiración del libro rojo/Sesiones/EP04 - 20260906\|EP04 - 20260906 - La porra del Viejo Tuk]]
 - [[2.- DnD/Historias/La conspiración del libro rojo/Sesiones/EP05 - 20260920\|EP05 - 20260920 - El fantasma y la porra perdida]]
 - [[2.- DnD/Historias/La conspiración del libro rojo/Sesiones/EP06 - 20261018\|EP06 - 20261018 - El troll de los páramos]]
+- [[2.- DnD/Historias/La conspiración del libro rojo/Sesiones/EP07 - 20261122\|EP07 - 20261122 - Preparativos de boda]]

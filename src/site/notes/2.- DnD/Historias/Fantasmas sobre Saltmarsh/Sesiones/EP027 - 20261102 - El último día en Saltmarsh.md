@@ -97,4 +97,4 @@ La llama sigue viva.
 Portento 3 y 10
 
 ---
-[[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP026 - 20261026 - El destierro fingido\|<- Anterior]] | [[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP028 - 20261109\|Siguiente ->]]
+[[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP026 - 20261026 - El destierro fingido\|<- Anterior]] | [[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP028 - 20261109 - La emboscada de la ciénaga\|Siguiente ->]]

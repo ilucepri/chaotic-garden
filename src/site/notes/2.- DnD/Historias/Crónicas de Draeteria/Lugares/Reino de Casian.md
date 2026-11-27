@@ -30,7 +30,19 @@ Las tierras más cercanas al bosque están dañadas por ataques de animales, y l
 
 El **Bosque de los Colosos** tiene árboles como varias secuoyas juntas, que menguan hacia la linde. Nadie sabe por qué sus criaturas son tan grandes; cuanto más adentro, más grandes. Hay teorías (el agua, un nexo arcano), nada confirmado.
 
+**Lugares del pueblo (EP03):** el barracón de piedra, que hace de ayuntamiento y de refugio, con una gran **enfermería** bajo un águila dorada (sitio para unas treinta personas, más de la mitad ocupada); la iglesia de **Solara**; la taberna **La Jarra Dorada**, la más antigua del pueblo, cuyo licor de la casa es la **Jarra Colosal**; el mercado de la plaza, con una pequeña herrería; y los molinos, orgullo del pueblo. Hacia el bosque hay menos campos, y son los más destrozados.
+
+> [!WARNING]
+> El rugido de la bestia, amplificado por magia, se oye desde el pueblo cada 3 o 4 noches, y suele ir precedido de destellos de luz azul en el bosque.
+
 ![EP02 - 20261030-1.png](/img/user/2.-%20DnD/Historias/Cr%C3%B3nicas%20de%20Draeteria/Docs/EP02%20-%2020261030-1.png)
+
+### La cueva de la catarata
+
+En el Bosque de los Colosos, a unas tres horas de la linde siguiendo un río hacia el oeste, el río cae en una catarata junto a la que se abre una cueva de unos diez metros de alto. Era la guarida de la bestia (EP04). Dentro, tras una **puerta secreta mágica**, hay un **laboratorio abandonado** desde hace meses: animales diseccionados, órganos en tarros, libros en blanco borrados con magia, una hoguera con papeles quemados y un estandarte con un símbolo desconocido.
+
+> [!WARNING]
+> Quien montó ese laboratorio transformó a la fuerza a una criatura del bosque con cristales mágicos. No se sabe quién fue ni si hay más.
 
 ### Los Viñedos Risueños
 
@@ -89,6 +101,20 @@ Bardo errante (genasi de fuego, cuentacuentos) y bailarina errante cuyas llamas 
 Responsable de Bhergrim, de unos cuarenta años, andar pausado y kilt. Recibió al grupo en EP02, agotado por los ataques continuos de bestias. Les contará los detalles de la situación.
 
 ![EP02 - 20261030-3.png](/img/user/2.-%20DnD/Historias/Cr%C3%B3nicas%20de%20Draeteria/Docs/EP02%20-%2020261030-3.png)
+
+### Padre Gunnar
+
+Orco de unos sesenta años, clérigo de Solara, a cargo de la enfermería del barracón de Bhergrim. Serio pero amable, trabaja sin descanso y se le ve agotado. Celestine le ayuda.
+
+![EP03 - 20261106.png](/img/user/2.-%20DnD/Historias/Cr%C3%B3nicas%20de%20Draeteria/Docs/EP03%20-%2020261106.png)
+
+### Richard y Lisa
+
+Caballeros de la expedición que entró en el bosque hace dos semanas. Richard quedó destrozado (torso vendado, piernas y brazo rotos) y casi muere; vio al caballero semielfo de los Grifos hablar con dos compañeros y no le gustó. Lisa y otro superviviente sacaron a los heridos del bosque.
+
+### El tabernero de La Jarra Dorada y Christine
+
+Humano negro, calvo y malhablado. Su hija Christine, de unos veinte años, atiende las mesas.
 
 ## Información clave
 

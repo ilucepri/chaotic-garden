@@ -23,3 +23,5 @@
 - [[2.- DnD/Historias/Crónicas de Draeteria/Sesiones/EP01 - 20261023\|EP01 - 20261023]]
 - [[2.- DnD/Historias/Crónicas de Draeteria/Sesiones/EP02 - 20261030\|EP02 - 20261030]]
 - [[2.- DnD/Historias/Crónicas de Draeteria/Sesiones/EP03 - 20261106\|EP03 - 20261106]]
+- [[2.- DnD/Historias/Crónicas de Draeteria/Sesiones/EP04 - 20261120\|EP04 - 20261120]]
+- [[2.- DnD/Historias/Crónicas de Draeteria/Sesiones/EP05 - 20261127\|EP05 - 20261127]]
