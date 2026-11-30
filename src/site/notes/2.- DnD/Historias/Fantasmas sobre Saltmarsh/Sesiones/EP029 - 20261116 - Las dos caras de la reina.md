@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/2-dn-d/historias/fantasmas-sobre-saltmarsh/sesiones/ep-029-20261116-las-dos-caras-de-la-reina/","noteIcon":""}
 ---
 
-bi# EP029 - 20261116 - Las dos caras de la reina
+# EP029 - 20261116 - Las dos caras de la reina
 
 #rol #dnd #FantasmasSobreSaltmarsh #dnd/session
 
@@ -91,17 +91,6 @@ De Saurif, ni rastro. Su cuarto vacío y el incienso recién apagado dejaban cla
 - **Semuanya:** deidad de los hombres lagarto (estatuilla de marfil hallada en la guarida).
 - **Sociedad lagarto:** matriarcal en el papel, pero los guerreros desprecian a las hembras forasteras (*"hechas para parir"*); con pocas hembras, algunos machos se vuelven hembra. La guarida es un enorme laberinto de cavernas.
 - **Lore de mapa:** remontaron el río **Kingsfisher** (enlaza con el Dunwater); en el mapa hay marcada una **casa maldita**; la torre del mago se llama **Xenopus**; el padre de Virellia se llama **Quereden**.
-- Sesión sin combate (de intriga y exploración). **Arkos en segundo plano** (jugador indispuesto).
 
 ---
-*Notas de sesión originales:*
-
-bucles, ojos azules, perillita.
-izquierda girar izquierda, luego derecha, luego izquierda y la puerta de la izquierda
-derecha,recto, izquierda izquierda
-Semoaya
-magia de 
-transparente, burbujeante sin estar caliente.
-
----
-[[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP028 - 20261109 - La emboscada de la ciénaga\|<- Anterior]] | [[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP030 - 20261123\|Siguiente ->]]
+[[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP028 - 20261109 - La emboscada de la ciénaga\|<- Anterior]] | [[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP030 - 20261123 - La bestia del lago\|Siguiente ->]]
