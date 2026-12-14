@@ -75,4 +75,37 @@ Hombrecillo regordete con ojos muertos. Limpia vasos mecánicamente. Poco hablad
 ### Mary
 Una mujer que llora constantemente. Sus gimoteos se escuchan por todo el pueblo. No hemos interactuado con ella directamente.
 
+### Rennik Vesparo
+Cazador de monstruos y monje. Cayó del techo de la mansión Kolyana en pleno asedio y luchó a nuestro lado con bombas de humo, abrojos y una movilidad de araña. Busca a su maestro Daryan. Syn lo recibió con recelo; Bhaziros lo aceptó por pragmatismo. Viajó con nosotros hasta que **Strahd se lo llevó** junto a Ireena en EP16.
+
+### Daryan
+Maestro de Rennik. 40 o 50 años, sombrero de ala ancha y gabardina de cuero. Su rastro se pierde en la niebla. Le advirtió a Rennik que nunca se enfrentara a Strahd. **Paradero desconocido.**
+
+### Las tres Vistani de la taberna
+Nos miraron con curiosidad y poco más. *"Aquí no pasa nada. Mary llora, como siempre. Si no es ella, será otra."* Nos explicaron lo de los espíritus que marchan cada noche hacia Ravenloft.
+
+### Strahd von Zarovich
+Lo vimos por primera vez aquí, llamando con toda educación a la puerta de la mansión Kolyana. Fue el general de Syn. Ver la sección del asedio.
+
+---
+
+## El asedio a la mansión Kolyana
+
+Strahd no puede entrar en una casa sin invitación, y toda la noche de EP07 y EP08 giró en torno a eso. Lanzó lobos, gules y zombis contra la mansión mientras intentaba hipnotizar con la mirada a quien pudiera abrirle. Rennik le rompía la línea de visión con bombas de humo.
+
+Cuando por fin tuvo a Ireena encantada frente a una ventana rota, Arkarian la dejó muda de risa para que no pudiera invitarlo. Bhaziros se interpuso de espaldas y Strahd le sacó la sangre del cuerpo en un chorro hasta dejarlo a un paso de la muerte. Mostró entonces su verdadera cara, llena de arrugas.
+
+Lo que lo detuvo fueron **las doce campanadas de la iglesia a medianoche**: una miríada de espíritus verdosos salió de la oscuridad y lo atacó. Huyó jurando que no descansaría hasta estar unido a su amor.
+
+---
+
+## Información clave
+
+- Los espíritus del cementerio son aventureros caídos en Barovia, enterrados por Strahd como burla. Cada noche marchan hacia Ravenloft. La noche del asedio se desviaron para atacarlo.
+- Los no-muertos barovianos aguantan en pie más de lo normal, y Doru se regeneraba salvo con daño radiante.
+- El padre Donavich enterró hace tres lunas a un pequeño grupo de aventureros; cuando le llegan ya no llevan ropa.
+- En el pueblo hay un carro pero no caballos: no aguantan vivos mucho tiempo.
+- Un paquete de cuero con una muda de adulto, dejado a propósito entre los matorrales del camino al río Tser, y un rastro de pisadas pequeñas cerca del pueblo. No los investigamos.
+- Ismark se quedó como burgomaestre.
+
 

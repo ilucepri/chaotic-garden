@@ -65,6 +65,14 @@ La casa más cochambrosa del barrio norte, cerca de la mansión Wachter. Aquí v
 
 Comercio de dos plantas con un cartel en forma de ataúd sobre la puerta principal. Todos los postigos siempre cerrados. Los transeúntes evitan pasar cerca. Aquí fue el combate contra los cinco engendros vampíricos (EP11-EP13). Henrik guardaba las cajas de engendros por encargo de un **extranjero desconocido** que le pagó mucho oro. Era una víctima, no un cómplice voluntario.
 
+### La plaza
+
+Cepos con cabezas de burro de yeso, el castigo favorito del burgomaestre para quien se queja. Proclamas del último festival, *"La verbena de la cabeza del lobo"*.
+
+### La puerta norte
+
+Por donde huimos de la ciudad en EP15. Syn forzó el candado y allí nos alcanzó Izek con diez guardias. Cerca hay un arbusto hueco donde Yevgeni y Szoldar se escondían de pequeños.
+
 ---
 
 ## NPCs
@@ -99,6 +107,7 @@ Forastero misterioso. Pelo rubio blanqueado, muy bien ataviado y limpio para ser
 
 ### Lady Fiona Wachter
 Noble que vive en la Wachterhaus. Considera que su familia son los herederos legítimos del puesto de burgomaestre. Sin dinero y sin seguidores, excepto *"su club de lectura"*. Según Yevgeni (= Strahd disfrazado), *"puede que fuera mejor o peor que Vargas, pero desde luego está más cuerda."* No la hemos conocido en persona todavía.
+Sus hijos se beben el vino bueno de la posada. Según el barón Dmitri Krezkov, proclama abiertamente su simpatía por Strahd, al que considera un gran líder, y con Vargas muerto es quien tiene más opciones de hacerse con Vallaki.
 
 ### Szoldar
 Cazador local. Barbudo. Murió en el ataque a la iglesia de San Andral mientras el grupo peleaba en la tienda de Henrik. **Muerto.**
@@ -114,6 +123,19 @@ Monaguillo de la iglesia de San Andral. Huérfano, perdió a sus padres ante los
 
 ### Henrik van der Voort
 Fabricante de ataúdes. Un extranjero desconocido le ofreció mucho oro a cambio de guardar unas cajas (que contenían engendros vampíricos). También le pidió que guardara los huesos de San Andral entre ellas, de ahí el encargo a Milivoj. Era una víctima que actuó por miedo y necesidad. Huyó en cuanto el grupo le dejó marchar.
+En EP23 nos cruzamos con "Henrik" a las puertas de Krezk, repartiendo ataúdes con su carromato. **No era él: era Strahd con su forma.** Del Henrik real no sabemos nada.
+
+### Laszlo
+Vecino que llamó a la puerta de la posada la noche de los engendros. Arkarian, de portero, lo interrogó tanto que se marchó corriendo. No era un vampiro.
+
+### El hijo del burgomaestre
+Izek confesó que mató a Vargas y a Lydia, pero que *"el niño le parecía demasiado"*. Sigue vivo. No lo conocemos.
+
+### El elfo del ocaso
+Trabaja la madera en la ciudad, según los cazadores. No hay herrero en Vallaki. No lo conocemos.
+
+### Rennik Vesparo
+Cazador de monstruos y monje que se unió al grupo durante el asedio a la mansión Kolyana (ver [[2.- DnD/Historias/Curse of Strahd/Lugares/Pueblo de Barovia\|Pueblo de Barovia]]). En Vallaki preguntó por su maestro Daryan sin suerte. **Capturado por Strahd** junto a Ireena en el bosque del norte (EP16).
 
 ---
 
@@ -122,3 +144,6 @@ Fabricante de ataúdes. Un extranjero desconocido le ofreció mucho oro a cambio
 - Los festivales del burgomaestre son semanales o casi. Formato cambiante: el de la cabeza de lobo consistió en apuñalar cadáveres de lobo con picas. El siguiente iba a ser una gran hoguera (el Festival del Sol Llameante), fue cancelado por el caos de Izek.
 - Los engendros vampíricos pueden entrar en Vallaki sin restricción, solo Strahd en persona parece bloqueado (si los festivales funcionan, que es dudoso).
 - Acuerdo vigente con Urwin: investigar el Mago de los Vinos → alojamiento y comida gratis.
+- Tras la muerte de Vargas, Lydia e Izek, Vallaki está sin burgomaestre ni capitán de la guardia. El padre Lucian cargó toda la culpa sobre Izek y nos pidió no volver en un tiempo.
+- La guardia eliminó a los engendros que quedaron sueltos tras el incendio de la tienda de ataúdes (lo anunció Izek).
+- El engendro que escapó mostrando la cara de alguien conocido y el falso Yevgeni eran Strahd.

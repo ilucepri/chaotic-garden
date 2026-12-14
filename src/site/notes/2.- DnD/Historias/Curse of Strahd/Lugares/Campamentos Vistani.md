@@ -79,3 +79,13 @@ Localización: pendiente.
 **Carta 5, El Señor de la Noche (Strahd):**
 *"Vuestro enemigo en la oscuridad, cuyos poderes van más allá de la inmortalidad."*
 Localización: el maldito acecha en aquel lugar al que debe volver. No ir sin preparación → **Castillo Ravenloft**.
+
+### Estado de las cartas (a EP27)
+
+- **Carta 1, El Nigromante:** pendiente. Colina del Ayer, druidas oscuros. Ya hemos visto su marca en una trampa al norte de Vallaki.
+- **Carta 2, El Mirmidón:** **conseguida.** El **Símbolo Sagrado de Ravenkind**, del tesoro de la Madre Noche en el [[2.- DnD/Historias/Curse of Strahd/Lugares/Cubil de lobos\|Cubil de lobos]]. Lo lleva Elara.
+- **Carta 3, La soldado:** pendiente. Paso de Solenka, al sur.
+- **Carta 4, La Marioneta:** **localizado.** Es **Clovin**, el músico de dos cabezas de la [[2.- DnD/Historias/Curse of Strahd/Lugares/Abadía de Santa Markovia\|Abadía de Santa Markovia]]. Aliado de poca confianza, pero dispuesto.
+- **Carta 5, El Señor de la Noche:** Ravenloft, para el final.
+
+Las localizaciones que dio "Yevgeni" venían de Strahd, pero la del lago Baratok resultó ser cierta.

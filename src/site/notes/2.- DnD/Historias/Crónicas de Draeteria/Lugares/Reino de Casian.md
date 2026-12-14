@@ -44,6 +44,10 @@ En el Bosque de los Colosos, a unas tres horas de la linde siguiendo un río hac
 > [!WARNING]
 > Quien montó ese laboratorio transformó a la fuerza a una criatura del bosque con cristales mágicos. No se sabe quién fue ni si hay más.
 
+### El Valle del Hacha Helada
+
+Pueblo del norte de Casian, junto a la frontera con [[2.- DnD/Historias/Crónicas de Draeteria/Lugares/Malfesto\|Malfesto]]. Allí se han detectado **perturbaciones mágicas**, y es el destino de la segunda misión del grupo (EP05). La erudita Elaiza Monca, de los Buscadores Arcanos, está allí por otros motivos.
+
 ### Los Viñedos Risueños
 
 El mayor viñedo del reino y el más famoso.
@@ -98,13 +102,13 @@ Bardo errante (genasi de fuego, cuentacuentos) y bailarina errante cuyas llamas 
 
 ### Raymund McGreggor
 
-Responsable de Bhergrim, de unos cuarenta años, andar pausado y kilt. Recibió al grupo en EP02, agotado por los ataques continuos de bestias. Les contará los detalles de la situación.
+Responsable de Bhergrim, de unos cuarenta años, andar pausado y kilt. Recibió al grupo en EP02, agotado por los ataques continuos de bestias. Lleva un reloj de bolsillo en el kilt. En EP05, tras saber lo del laboratorio, avisó al fuerte de los Lobos Esmeralda para que vigilen la zona. El grupo será siempre bienvenido en Bhergrim.
 
 ![EP02 - 20261030-3.png](/img/user/2.-%20DnD/Historias/Cr%C3%B3nicas%20de%20Draeteria/Docs/EP02%20-%2020261030-3.png)
 
 ### Padre Gunnar
 
-Orco de unos sesenta años, clérigo de Solara, a cargo de la enfermería del barracón de Bhergrim. Serio pero amable, trabaja sin descanso y se le ve agotado. Celestine le ayuda.
+Orco de unos sesenta años, clérigo de Solara, a cargo de la enfermería del barracón de Bhergrim. Serio pero amable, trabaja sin descanso y se le ve agotado. Celestine le ayuda. Odia a los demonios. Hace menos de un año sintió algo extraño un día ("una chincheta en el zapato") y no consigue recordarlo bien (EP05). En su iglesia hay doce altares, uno por dios, agrupados en tríadas.
 
 ![EP03 - 20261106.png](/img/user/2.-%20DnD/Historias/Cr%C3%B3nicas%20de%20Draeteria/Docs/EP03%20-%2020261106.png)
 
@@ -112,9 +116,15 @@ Orco de unos sesenta años, clérigo de Solara, a cargo de la enfermería del ba
 
 Caballeros de la expedición que entró en el bosque hace dos semanas. Richard quedó destrozado (torso vendado, piernas y brazo rotos) y casi muere; vio al caballero semielfo de los Grifos hablar con dos compañeros y no le gustó. Lisa y otro superviviente sacaron a los heridos del bosque.
 
-### El tabernero de La Jarra Dorada y Christine
+### Sabbolt el Huraño y Christine
 
-Humano negro, calvo y malhablado. Su hija Christine, de unos veinte años, atiende las mesas.
+El tabernero de La Jarra Dorada: humano negro, calvo, malhablado y de pocas palabras (gruñe más que habla), aunque delante de niños se modera. Le sirvió a Tilo agua helada con cubitos de hielo con una llamita dentro. Su hija **Christine**, de unos veinte años, atiende las mesas.
+
+![EP05 - 20261127.png](/img/user/2.-%20DnD/Historias/Cr%C3%B3nicas%20de%20Draeteria/Docs/EP05%20-%2020261127.png)
+
+### Elaiza Monca
+
+Erudita orca de los **Buscadores Arcanos**, algo más joven que Arturito, que la conoce en persona. Maja, enamorada de la historia, los mitos y las leyendas de Casian. Está en el Valle del Hacha Helada.
 
 ## Información clave
 

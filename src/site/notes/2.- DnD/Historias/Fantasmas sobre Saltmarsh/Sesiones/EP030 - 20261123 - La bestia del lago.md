@@ -72,4 +72,4 @@ Saurif aceptó sentarse con ellos. En un común tosco los repasó a todos con un
 - Sesión de exploración y diálogo (sin combate). Quedan **3 días** para matar a Mil Dientes.
 
 ---
-[[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP029 - 20261116 - Las dos caras de la reina\|<- Anterior]] | [[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP031 - 20261130\|Siguiente ->]]
+[[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP029 - 20261116 - Las dos caras de la reina\|<- Anterior]] | [[2.- DnD/Historias/Fantasmas sobre Saltmarsh/Sesiones/EP031 - 20261130 - Mil inviernos\|Siguiente ->]]
